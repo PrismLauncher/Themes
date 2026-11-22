@@ -41,7 +41,7 @@ QToolBar QToolButton:pressed:enabled {
 QToolBar QToolButton:disabled {
     color: #9AACD2;
 }
-/* Prism's instance bar gives Launch and Export the same popup mode. */
+/* Launch and Export share a popup mode. Match the English Launch label. */
 QToolBar#instanceToolBar QToolButton[text="&Launch"]:enabled,
 QToolBar#instanceToolBar QToolButton[text="Launch"]:enabled,
 InstanceWindow QToolButton[text="&Launch"]:enabled,
@@ -50,10 +50,10 @@ InstanceWindow QToolButton[text="Launch"]:enabled {
     color: #142453;
     font-weight: bold;
 }
-QToolBar#instanceToolBar QToolButton[text="&Launch"]:hover,
-QToolBar#instanceToolBar QToolButton[text="Launch"]:hover,
-InstanceWindow QToolButton[text="&Launch"]:hover,
-InstanceWindow QToolButton[text="Launch"]:hover {
+QToolBar#instanceToolBar QToolButton[text="&Launch"]:hover:enabled,
+QToolBar#instanceToolBar QToolButton[text="Launch"]:hover:enabled,
+InstanceWindow QToolButton[text="&Launch"]:hover:enabled,
+InstanceWindow QToolButton[text="Launch"]:hover:enabled {
     background: #FFF184;
 }
 QToolBar QToolButton::menu-button,
@@ -79,11 +79,31 @@ InstanceWindow QToolButton[text="Launch"]::menu-button:enabled {
     background: #F4CD32;
     border-color: #B99020;
 }
-QToolBar#instanceToolBar QToolButton[text="&Launch"]::menu-button:hover,
-QToolBar#instanceToolBar QToolButton[text="Launch"]::menu-button:hover,
-InstanceWindow QToolButton[text="&Launch"]::menu-button:hover,
-InstanceWindow QToolButton[text="Launch"]::menu-button:hover {
+QToolBar#instanceToolBar QToolButton[text="&Launch"]::menu-button:hover:enabled,
+QToolBar#instanceToolBar QToolButton[text="Launch"]::menu-button:hover:enabled,
+InstanceWindow QToolButton[text="&Launch"]::menu-button:hover:enabled,
+InstanceWindow QToolButton[text="Launch"]::menu-button:hover:enabled {
     background: #FFF184;
+}
+QToolBar#instanceToolBar QToolButton[text="&Launch"]:pressed:enabled,
+QToolBar#instanceToolBar QToolButton[text="Launch"]:pressed:enabled,
+InstanceWindow QToolButton[text="&Launch"]:pressed:enabled,
+InstanceWindow QToolButton[text="Launch"]:pressed:enabled,
+QToolBar#instanceToolBar QToolButton[text="&Launch"]::menu-button:pressed:enabled,
+QToolBar#instanceToolBar QToolButton[text="Launch"]::menu-button:pressed:enabled,
+InstanceWindow QToolButton[text="&Launch"]::menu-button:pressed:enabled,
+InstanceWindow QToolButton[text="Launch"]::menu-button:pressed:enabled {
+    background: #E2BD2B;
+}
+InstanceWindow QToolButton[text="&Launch"]:focus:enabled,
+InstanceWindow QToolButton[text="Launch"]:focus:enabled {
+    border-color: #82DAFF;
+}
+InstanceWindow QToolButton[text="&Launch"]:disabled,
+InstanceWindow QToolButton[text="Launch"]:disabled {
+    color: #9AACD2;
+    background: #1D326A;
+    border-color: #354F88;
 }
 
 QMenu {
